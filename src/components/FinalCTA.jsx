@@ -36,7 +36,7 @@ export default function FinalCTA() {
       <div aria-hidden="true" style={{ color: "var(--gold-light)", fontSize: "26px", letterSpacing: "0.16em", marginBottom: "18px" }}>★★★★★</div>
       <h2 id="review-title" style={{ fontFamily: "var(--font-serif)", fontWeight: 400, fontSize: "clamp(28px, 4vw, 48px)", margin: 0 }}>Conte como foi sua experiência.</h2>
       <p style={{ color: "var(--text-muted)", lineHeight: 1.8, margin: "16px auto 24px", maxWidth: "520px" }}>Sua avaliação ajuda a Iriceli Móveis a melhorar e outras pessoas a conhecerem nosso trabalho.</p>
-      <PearlButton href="https://g.page/r/CYNJugBilJpbEBM/review" target="_blank" rel="noopener noreferrer">Avaliar no Google</PearlButton>
+      <PearlButton className="final-cta__button" href="https://g.page/r/CYNJugBilJpbEBM/review" target="_blank" rel="noopener noreferrer">Avaliar no Google</PearlButton>
     </section>
     </>
   );
