@@ -996,6 +996,10 @@ button { font: inherit; }
 
 @media (max-width: 600px) {
   :root { --page-x: 18px; --navbar-height: 68px; }
+  /* Keep the initial navbar area on the same background as the mobile story. */
+  .navbar { margin-top: 0; top: 0; }
+  #root:has(.mobile-story) { background: #10131d; }
+  #root:has(.mobile-story) .site-background { top: var(--navbar-height); }
   .scroll-story { height: 700svh; }
   .story-visual, .story-scene { display: none; }
   .mobile-story { display: block; position: relative; height: 100%; }
